@@ -13,6 +13,8 @@ Backend
 > * OligoLibrary
 > * gDNA Library
 > * Antibodies
+3. Google Log-in
+> * Users Table to be added
 
 > APIs for each table
 > * Find item(s) by: name, category, catalog number, partial string in the description, number in stock, whether needed to order
